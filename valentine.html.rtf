@@ -1,0 +1,79 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww23580\viewh14560\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+  <meta charset="UTF-8">\
+  <title>Valentine?</title>\
+  <style>\
+    body \{\
+      height: 100vh;\
+      display: flex;\
+      justify-content: center;\
+      align-items: center;\
+      font-family: Arial, sans-serif;\
+      background: #ffe6eb;\
+    \}\
+\
+    .box \{\
+      text-align: center;\
+      position: relative;\
+    \}\
+\
+    h1 \{\
+      margin-bottom: 30px;\
+    \}\
+\
+    button \{\
+      padding: 12px 25px;\
+      font-size: 16px;\
+      border: none;\
+      border-radius: 8px;\
+      cursor: pointer;\
+    \}\
+\
+    #yes \{\
+      background-color: #ff4d6d;\
+      color: white;\
+      margin-right: 20px;\
+    \}\
+\
+    #no \{\
+      background-color: #6c757d;\
+      color: white;\
+      position: absolute;\
+    \}\
+  </style>\
+</head>\
+<body>\
+  <div class="box">\
+    <h1>Will you be my Valentine? \uc0\u55357 \u56470 </h1>\
+    <button id="yes" onclick="yesClicked()">Yes</button>\
+    <button id="no">No</button>\
+  </div>\
+\
+  <script>\
+    const noBtn = document.getElementById("no");\
+\
+    noBtn.addEventListener("mouseover", () => \{\
+      const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);\
+      const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);\
+      noBtn.style.left = x + "px";\
+      noBtn.style.top = y + "px";\
+    \});\
+\
+    function yesClicked() \{\
+      document.body.innerHTML = `\
+        <h1 style="color:#ff4d6d; text-align:center;">\
+          Yaaay! \uc0\u55357 \u56469 \u55358 \u56688 <br>You just made my day \u10084 \u65039 \
+        </h1>`;\
+    \}\
+  </script>\
+</body>\
+</html>\
+}
